@@ -179,6 +179,6 @@ Formatting templates (example):
 
 ## Important Dates
 
-- **03/30/2026** — Initial project proposal due
-- **04/27/2026** — Last day of class & project presentations
-- **05/10/2026** — Final paper due 
+- **04/05/2027** — Initial project proposal due
+- **05/03/2027** — Last day of class & project presentations
+- **05/12/2027** — Final paper due 

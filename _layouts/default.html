@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="topbar">
+    <a href="https://www.tufts.edu" target="_blank">tufts.edu</a>
+    <a href="https://sites.tufts.edu/aida/" target="_blank">AIDA lab</a>
+    <a href="mailto:Shuo.Zhang@tufts.edu">Contact</a>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-text">
+        <strong>Tufts University</strong><br>
+        <span class="brand-code">DATA0222</span><br>
+        <em>Spring 2027</em>
+      </span>
+    </a>
+    <nav class="site-nav">
+      {% assign links = "index.html|Home,course-info.html|Course info,readings.html|Readings,teams.html|Teams,final-proj.html|Final project,guest-speaker.html|Guest speakers,supplement.html|Supplements" | split: "," %}
+      {% for l in links %}
+        {% assign p = l | split: "|" %}
+        {% assign stem = p[0] | remove: ".html" %}
+        {% assign here = page.url | remove: ".html" | remove: "/index" %}
+        {% if p[0] == "index.html" %}{% assign target = "/" %}{% else %}{% assign target = "/" | append: stem %}{% endif %}
+        <a href="{{ p[0] }}"
+           class="{% if page.url == '/' or page.url == '/index.html' %}{% if p[0] == 'index.html' %}active{% endif %}{% elsif page.url contains stem and p[0] != 'index.html' %}active{% endif %}">{{ p[1] }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+
+  <main class="page markdown-body">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <h4>Contact</h4>
+      <a href="mailto:Shuo.Zhang@tufts.edu">Shuo.Zhang@tufts.edu</a>
+      <a href="mailto:Yuhan.Yang@tufts.edu">Yuhan.Yang@tufts.edu</a>
+    </div>
+    <div>
+      <h4>Info</h4>
+      Mondays 6:00–9:00pm<br>Lane Hall, Room 100A<br>Medford campus, Tufts University
+    </div>
+  </footer>
+</body>
+</html>
