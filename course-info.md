@@ -14,7 +14,3 @@ To adapt to the rapidly evolving field of AI, this course is designed to simulat
   - [<i>Speech and Language Processing 3rd edition</i> by Jurafsky & Martin (SLP3) <Jan 2026 release>](https://tufts.box.com/s/v5zihcdfdzmemmroov4puvj8hlu8zon8)
   - [<i>Dive into Deep Learning</i> (D2L)](https://d2l.ai)
 - [Course syllabus (PDF)](DATA0297_syllabus_SPR.pdf) 
-- [Course Canvas](https://canvas.tufts.edu/courses/72751)
-- [Course GitHub](https://github.com/Tufts-University/DATA0297-DL-SP26)
-- [Tufts academic calendar](https://students.tufts.edu/registrar/courses-and-calendars/academic-calendar)
-- [Proposed final projects](projects.html)

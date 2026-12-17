@@ -62,6 +62,7 @@ tr:hover td { background: var(--accent-tint); }
 /* footer */
 .site-footer { background: var(--accent); color: #fff; display: flex; flex-wrap: wrap; gap: 4rem; padding: 3rem 3vw; font-size: 0.95em; }
 .site-footer h4 { color: #fff; font-size: 1.3em; text-transform: uppercase; margin: 0 0 0.8rem; }
+.site-footer strong { color: #fff; }
 .site-footer a { display: block; color: #fff; border: 0; padding: 0.35em 0; }
 .site-footer a:hover { text-decoration: underline; color: #fff; }
 
